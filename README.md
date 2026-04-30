@@ -17,8 +17,11 @@
 
 **Compatibility:**  
 
-- Minecraft version **1.21.1**  
-- Neo-Forge version **21.1.211**  
+- Tested on:  
+  - Minecraft version **1.21.1**  
+  - Neo-Forge version **21.1.211**  
+- Should also work on newer versions without any issues.  
+- ⚠️ If you encounter any compatibility issues, feel free to report them. I will update the mod as quickly as possible.  
 
 **Installation:**  
 
@@ -38,8 +41,11 @@
 
 **Compatibilité :**  
 
-- Minecraft version **1.21.1**  
-- Neo-Forge version **21.1.211**  
+- Testé sur :  
+  - Minecraft version **1.21.1**  
+  - Neo-Forge version **21.1.211**  
+- Devrait également fonctionner sur les versions supérieures sans problème.  
+- ⚠️ En cas de problème de compatibilité, n’hésitez pas à le signaler. Je mettrai le mod à jour dès que possible.  
 
 **Installation :**  
 
@@ -52,5 +58,3 @@
 ## Note
 
 > This mod works **server-side only**. Clients do not need to have it installed.  
-
----
